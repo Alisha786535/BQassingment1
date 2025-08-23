@@ -1,0 +1,66 @@
+
+body{
+    margin: 0% auto;
+}
+.container{
+    width: 100%;
+}
+.box1 {
+        background: linear-gradient(435deg, black 30%, rgb(75, 62, 62) 40%, rgba(62, 10, 10, 0.811) 50%, brown 70%);
+        text-align: center;
+        color: ghostwhite;
+    }
+
+    .box2 {
+        background-color: white;
+        display: flex;
+        margin: 0% auto;
+    }
+
+    .box2-left {
+        flex-basis: 50%;
+        color: rgb(72, 7, 7);
+        background-color: white;
+        padding: 20px;
+    }
+
+    .box2-right {
+        padding: 90px;
+        flex-basis: 50%;
+    }
+
+    .box3 {
+        margin: 0% auto;
+        color: rgb(173, 6, 6);
+        padding: 50px;
+        text-align: center;
+        background: linear-gradient(435deg, rgb(75, 0, 2) 35%, rgba(73, 35, 35) 38%, black 110%);
+    }
+
+    table {
+        border: 5px solid rgb(175, 6, 6);
+        align-items: center;
+    }
+    th {
+        background-color: white;
+        text-align: center;
+        color: rgb(175, 6, 6);
+    }
+
+    td {
+        background-color: white;
+        text-align: center;
+        color: rgb(175, 6, 6);
+    }
+    .box-b{
+        display: block;
+    }
+    .box-b a{
+    text-decoration: none;
+    color: maroon;
+    text-align: right;
+    margin: 250px;
+    }
+    .box-b button{
+        width: fit-content;
+    }
